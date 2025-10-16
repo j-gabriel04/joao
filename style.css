@@ -1,0 +1,163 @@
+:root {
+  --bg-main: #d8f2e0;
+  --card-bg: #3d4e49;
+  --text-light: #ffffff;
+  --text-muted: #cccccc;
+  --green: #6ac489;
+  --orange: #f47c20;
+  --gray: #999999;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-light);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 10px 40px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center; 
+  gap: 12px;          
+}
+
+.logo-img {
+  width: 70px;   
+  height: auto;
+}
+
+.logo h1 {
+  color: #1b4a37;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.menu a {
+  margin-left: 40px;
+  text-decoration: none;
+  color: #1b4a37;
+  font-weight: 500;
+}
+
+/* CONTAINER DE CARDS */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+/* CARD */
+.card {
+  background-color: var(--card-bg);
+  border-radius: 14px;
+  padding: 60px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  background-color: #5e6b66;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.card p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+}
+
+.divider {
+  border-top: 1px solid #999;
+  margin: 10px 0;
+}
+
+/* STATUS */
+.status {
+  display: flex;
+  align-items: center;   
+  gap: 6px;              
+  margin-top: 10px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.status span {
+  font-size: 0.85rem;
+  margin-left: 6px;
+}
+
+.status svg {
+  width: 14px;           
+  height: 14px;
+  vertical-align: middle;
+}
+
+.status.coletado span { color: var(--green); }
+.status.pendente span { color: var(--orange); }
+.status.nao-coletado span { color: var(--black); }
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
+
+/* LOGO */
+.logo-img {
+  width: 90px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* IMAGENS DE PRODUTO */
+.produto-img {
+  width: 100%;
+  height: 300px;                  
+  object-fit: contain;           
+  background-color: rgba(219, 5, 5, 0.05);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+.produto-img:hover {
+  transform: scale(1.03); 
+}
